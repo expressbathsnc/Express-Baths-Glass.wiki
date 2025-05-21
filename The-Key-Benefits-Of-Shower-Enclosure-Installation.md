@@ -16,7 +16,7 @@ Because of its transparency, it gives the impression of spatial continuity. Usin
 
 It's hardly surprising that bacteria might thrive in toilets because of how moist and humid they are. The surface of your shower curtain could get a mildew film as time passes. Mildew and spores may ruin your bathroom's look and cause health issues. You can easily sidestep all of this with a glass shower enclosure. Unlike curtains, which may support the growth of microbes, glass is impermeable. On top of that, cleaning glass is a breeze.
 
-Ease Of Installation
+**Ease Of Installation**
 
 **[Shower Enclosure Installation Near You](https://expressbathsnc.com/)** on your own is surprisingly simple for most people in the neighbourhood. With the pre-assembled panels and easy-to-follow directions, you may be able to install it like an expert.
 
